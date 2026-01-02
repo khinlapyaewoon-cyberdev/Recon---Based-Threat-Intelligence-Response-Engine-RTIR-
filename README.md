@@ -98,7 +98,7 @@ Streamlit Dashboard & Structured TXT Export 📈📄
 Khin La Pyae Woon  
 AI-Enhanced Ethical Hacking | Cyber Defense | Digital Forensics | Analyze | Developing  
 
-Portfolio: khinlapyaewoon-cyberdev.vercel.app  
+Portfolio: https://khinlapyaewoon-cyberdev.vercel.app  
 LinkedIn: www.linkedin.com/in/khin-la-pyae-woon-ba59183a2  
 WhatsApp: https://wa.me/qr/MJYX74CQ5VA4D1  
 
@@ -114,3 +114,4 @@ This tool is strictly for **educational, defensive, and research purposes**.
 - Unauthorized analysis  
 
 RTIR v1.0 is designed to **raise threat awareness, improve defenses, and support secure incident response planning — never to attack**.
+
